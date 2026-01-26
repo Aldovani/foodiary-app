@@ -3,6 +3,8 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 import greetingBg from "@ui/assets/greetings-bg/image.png";
 
+import { AuthStackNavigationProps } from "@app/navigation/auth-stack";
+import { useNavigation } from "@react-navigation/native";
 import { AppText } from "@ui/components/app-text";
 import { Button } from "@ui/components/button";
 import { Logo } from "@ui/components/logo";
@@ -14,7 +16,7 @@ import { styles } from "./styles";
 
 export function Greetings() {
   const signInBottomSheetRef = useRef<ISignInBottomSheet>(null);
-
+  const navigation = useNavigation<AuthStackNavigationProps>();
   return (
     <>
       <ImageBackground
@@ -35,7 +37,9 @@ export function Greetings() {
               Controle sua dieta de forma simples
             </AppText>
             <View style={styles.ctaContent}>
-              <Button>Criar Conta</Button>
+              <Button onPress={() => navigation.navigate("Onboarding")}>
+                Criar Conta
+              </Button>
 
               <View style={styles.signInContainer}>
                 <AppText color={theme.colors.white}>Já tem conta?</AppText>
