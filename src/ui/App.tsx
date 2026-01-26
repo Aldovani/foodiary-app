@@ -4,8 +4,8 @@ import {
   HostGrotesk_600SemiBold,
   useFonts,
 } from "@expo-google-fonts/host-grotesk";
-import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import { Greetings } from "./screens/greetings";
 
 export default function App() {
   const [isFontsLoaded] = useFonts({
@@ -19,18 +19,8 @@ export default function App() {
   }
 
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaProvider>
+      <Greetings />
+    </SafeAreaProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#fff",
-    alignItems: "center",
-    justifyContent: "center",
-  },
-});
