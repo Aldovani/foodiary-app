@@ -29,7 +29,7 @@ export function Greetings() {
             Controle sua dieta de forma simples
           </AppText>
           <View style={styles.ctaContent}>
-            <Button>Hello</Button>
+            <Button>Criar Conta</Button>
 
             <View style={styles.signInContainer}>
               <AppText color={theme.colors.white}>Já tem conta?</AppText>

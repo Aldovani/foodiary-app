@@ -1,5 +1,14 @@
 import { theme } from '@ui/styles/theme';
 import { createVariants, VariantsProps } from '@ui/styles/utils/create-variants';
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  wrapper: {
+    borderRadius: 12,
+    overflow: 'hidden',
+    width: '100%',
+  },
+});
 
 export const buttonStyles = createVariants({
   base: {
@@ -19,6 +28,7 @@ export const buttonStyles = createVariants({
       default: {
         paddingVertical: 14,
         paddingHorizontal: 24,
+        width: '100%',
       },
 
       icon: {

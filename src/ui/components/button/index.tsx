@@ -1,7 +1,7 @@
 import { Platform, Pressable, View } from "react-native";
 
 import { AppText } from "../app-text";
-import { buttonStyles, type ButtonVariants } from "./styles";
+  import { buttonStyles, styles, type ButtonVariants } from "./styles";
 
 type ButtonProps = React.ComponentProps<typeof Pressable> &
   Omit<ButtonVariants, "disabled">;
@@ -22,7 +22,7 @@ export function Button({
     );
 
   return (
-    <View>
+    <View style={styles.wrapper}>
       <Pressable
         style={({ pressed }) => [
           buttonStyles({
