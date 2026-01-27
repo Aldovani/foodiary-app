@@ -3,10 +3,10 @@ import { createVariants, VariantsProps } from '@ui/styles/utils/create-variants'
 import { StyleSheet } from 'react-native';
 
 export const styles = StyleSheet.create({
-  wrapper: {
-    borderRadius: 12,
-    overflow: 'hidden',
-    width: '100%',
+
+  content: {
+    gap: 10,
+    alignItems: 'center',
   },
 });
 
@@ -14,8 +14,10 @@ export const buttonStyles = createVariants({
   base: {
     alignItems: 'center',
     justifyContent: 'center',
+    borderRadius: 12,
+    overflow: 'hidden',
   },
-  
+
   variants: {
     variant: {
       primary: {
@@ -24,12 +26,17 @@ export const buttonStyles = createVariants({
       secondary: {
         backgroundColor: theme.colors.gray[300],
       },
+      ghost: {
+        backgroundColor: 'transparent',
+      },
     },
     size: {
       default: {
         paddingVertical: 14,
         paddingHorizontal: 24,
+        minHeight: 52,
         width: '100%',
+
       },
 
       icon: {

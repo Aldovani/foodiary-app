@@ -7,7 +7,7 @@ import {
 import { Greetings } from "@ui/screens/greetings";
 import { Onboarding } from "@ui/screens/onboarding";
 
-type AuthStackParamList = {
+export type AuthStackParamList = {
   Greetings: undefined;
   Onboarding: undefined;
 };
@@ -25,7 +25,10 @@ const Stack = createNativeStackNavigator<AuthStackParamList>();
 
 export function AuthStack() {
   return (
-    <Stack.Navigator screenOptions={{ headerShown: false }}>
+    <Stack.Navigator
+      screenOptions={{ headerShown: false }}
+      initialRouteName="Greetings"
+    >
       <Stack.Screen name="Greetings" component={Greetings} />
       <Stack.Screen name="Onboarding" component={Onboarding} />
     </Stack.Navigator>
