@@ -32,7 +32,7 @@ export function SignBottomSheet({ ref }: ISignBottomSheetProps) {
         <BottomSheetView
           style={[
             styles.container,
-            { paddingBottom: safeAreaInsets.bottom + 32 },
+            { paddingBottom: safeAreaInsets.bottom === 0 ? 24 : safeAreaInsets.bottom },
           ]}
         >
           <AppText size="3xl" weight="semiBold" style={styles.heading}>

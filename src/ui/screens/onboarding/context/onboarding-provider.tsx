@@ -29,6 +29,7 @@ export function OnboardingProvider({ children }: OnboardingProviderProps) {
 
     if (!onboardingNavigation.canGoBack()) {
       goBack();
+      return;
     }
     onboardingNavigation.goBack();
 
